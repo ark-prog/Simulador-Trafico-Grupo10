@@ -5,7 +5,6 @@ Sección: 19965
 Proyecto: Simulador de Tráfico en una Intersección
 Grupo: 10
 Alumno: Trujillo Moreyra, Piero Ángel
-Código: U23248780
 Docente: Palomino Iriarte, Edwin 
 Año: 2026
 
